@@ -1,0 +1,20 @@
+{
+  "run_ids": [
+    "587d50904307"
+  ],
+  "skill_activations": {},
+  "tool_calls": {
+    "mcp__data__read_data": 1
+  },
+  "tool_executions": {},
+  "mcp_calls": {},
+  "unique_skills": 0,
+  "unique_tools": 1,
+  "model_requests": 2,
+  "input_tokens": 3190,
+  "output_tokens": 120,
+  "usage_status": "complete",
+  "usage_missing_requests": 0,
+  "cached_tokens_included_in_input": true,
+  "doctor_model_requests": 0
+}

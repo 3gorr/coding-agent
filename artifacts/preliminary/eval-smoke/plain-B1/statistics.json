@@ -1,0 +1,17 @@
+{
+  "run_ids": [
+    "a4062e6938d5"
+  ],
+  "skill_activations": {},
+  "tool_calls": {},
+  "mcp_calls": {},
+  "unique_skills": 0,
+  "unique_tools": 0,
+  "model_requests": 1,
+  "input_tokens": "unknown",
+  "output_tokens": "unknown",
+  "usage_status": "unknown",
+  "usage_missing_requests": 0,
+  "cached_tokens_included_in_input": true,
+  "doctor_model_requests": 0
+}

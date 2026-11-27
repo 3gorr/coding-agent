@@ -1,0 +1,25 @@
+{
+  "installed": {
+    "investigate-test-failure": {
+      "version": "1.0.0",
+      "sha256": "eb58e9a172eb3492775faca888749b873eb8adeab80f7abcb873a0331b5a5c22",
+      "source": "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/market/catalog.json"
+    },
+    "project-report": {
+      "version": "1.0.0",
+      "sha256": "17c0f9157f16cc6cf7f025b9acb4699365d4e597ea29c1af4b5fde10b5edfa92",
+      "source": "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/market/catalog.json"
+    },
+    "weekly-study-plan": {
+      "version": "1.0.0",
+      "sha256": "63f045d4b81cc08b9dd3de9bb37ab9d5beb9c1171d9ff167214aad6e0eec7323",
+      "source": "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/market/catalog.json"
+    },
+    "summarize-changelog": {
+      "version": "1.0.0",
+      "sha256": "be126cbae2aece7d6570d4788009db8f8c519a9aebaf8308983394300cac6156",
+      "source": "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/market/catalog.json"
+    }
+  },
+  "seen": []
+}

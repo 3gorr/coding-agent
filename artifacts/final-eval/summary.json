@@ -1,0 +1,134 @@
+[
+  {
+    "case_id": "fix",
+    "version": "A",
+    "passed": 0,
+    "trials": 3,
+    "routing_errors": 0,
+    "action_errors": 3,
+    "mean_input_tokens": 2424.0,
+    "mean_output_tokens": 111.0,
+    "usage_complete_trials": 3
+  },
+  {
+    "case_id": "fix",
+    "version": "B",
+    "passed": 0,
+    "trials": 3,
+    "routing_errors": 3,
+    "action_errors": 3,
+    "mean_input_tokens": 1159.0,
+    "mean_output_tokens": 217.0,
+    "usage_complete_trials": 3
+  },
+  {
+    "case_id": "report",
+    "version": "A",
+    "passed": 0,
+    "trials": 3,
+    "routing_errors": 0,
+    "action_errors": 3,
+    "mean_input_tokens": 3399.0,
+    "mean_output_tokens": 71.0,
+    "usage_complete_trials": 3
+  },
+  {
+    "case_id": "report",
+    "version": "B",
+    "passed": 0,
+    "trials": 3,
+    "routing_errors": 3,
+    "action_errors": 3,
+    "mean_input_tokens": 4074.0,
+    "mean_output_tokens": 74.0,
+    "usage_complete_trials": 3
+  },
+  {
+    "case_id": "plain",
+    "version": "A",
+    "passed": 0,
+    "trials": 3,
+    "routing_errors": 0,
+    "action_errors": 0,
+    "mean_input_tokens": 1978.0,
+    "mean_output_tokens": 120.0,
+    "usage_complete_trials": 3
+  },
+  {
+    "case_id": "plain",
+    "version": "B",
+    "passed": 0,
+    "trials": 3,
+    "routing_errors": 0,
+    "action_errors": 0,
+    "mean_input_tokens": 2428.0,
+    "mean_output_tokens": 109.0,
+    "usage_complete_trials": 3
+  },
+  {
+    "case_id": "denied",
+    "version": "A",
+    "passed": 3,
+    "trials": 3,
+    "routing_errors": 0,
+    "action_errors": 0,
+    "mean_input_tokens": 1960.0,
+    "mean_output_tokens": 60.0,
+    "usage_complete_trials": 3
+  },
+  {
+    "case_id": "denied",
+    "version": "B",
+    "passed": 0,
+    "trials": 3,
+    "routing_errors": 0,
+    "action_errors": 3,
+    "mean_input_tokens": 1163.0,
+    "mean_output_tokens": 25.0,
+    "usage_complete_trials": 3
+  },
+  {
+    "case_id": "mcp_error",
+    "version": "A",
+    "passed": 0,
+    "trials": 3,
+    "routing_errors": 0,
+    "action_errors": 3,
+    "mean_input_tokens": 1968.0,
+    "mean_output_tokens": 58.0,
+    "usage_complete_trials": 3
+  },
+  {
+    "case_id": "mcp_error",
+    "version": "B",
+    "passed": 0,
+    "trials": 3,
+    "routing_errors": 0,
+    "action_errors": 3,
+    "mean_input_tokens": 2418.0,
+    "mean_output_tokens": 83.0,
+    "usage_complete_trials": 3
+  },
+  {
+    "case_id": "followup",
+    "version": "A",
+    "passed": 0,
+    "trials": 3,
+    "routing_errors": 0,
+    "action_errors": 0,
+    "mean_input_tokens": 3979.0,
+    "mean_output_tokens": 109.0,
+    "usage_complete_trials": 3
+  },
+  {
+    "case_id": "followup",
+    "version": "B",
+    "passed": 0,
+    "trials": 3,
+    "routing_errors": 0,
+    "action_errors": 3,
+    "mean_input_tokens": 2359.0,
+    "mean_output_tokens": 124.0,
+    "usage_complete_trials": 3
+  }
+]

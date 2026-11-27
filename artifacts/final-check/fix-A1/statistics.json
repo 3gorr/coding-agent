@@ -1,0 +1,28 @@
+{
+  "run_ids": [
+    "73064c502f53"
+  ],
+  "skill_activations": {},
+  "tool_calls": {
+    "list_files": 1,
+    "read_file": 2,
+    "write_file": 1,
+    "Bash": 1
+  },
+  "tool_executions": {
+    "list_files": 1,
+    "read_file": 2,
+    "write_file": 1,
+    "Bash": 1
+  },
+  "mcp_calls": {},
+  "unique_skills": 0,
+  "unique_tools": 4,
+  "model_requests": 6,
+  "input_tokens": 10852,
+  "output_tokens": 210,
+  "usage_status": "complete",
+  "usage_missing_requests": 0,
+  "cached_tokens_included_in_input": true,
+  "doctor_model_requests": 0
+}

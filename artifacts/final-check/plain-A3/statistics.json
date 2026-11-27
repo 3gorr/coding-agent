@@ -1,0 +1,25 @@
+{
+  "run_ids": [
+    "0eba2096cb54"
+  ],
+  "skill_activations": {},
+  "tool_calls": {
+    "read_file": 1,
+    "write_file": 2,
+    "finish_run": 1
+  },
+  "tool_executions": {
+    "read_file": 1,
+    "finish_run": 1
+  },
+  "mcp_calls": {},
+  "unique_skills": 0,
+  "unique_tools": 3,
+  "model_requests": 2,
+  "input_tokens": 3133,
+  "output_tokens": 128,
+  "usage_status": "complete",
+  "usage_missing_requests": 0,
+  "cached_tokens_included_in_input": true,
+  "doctor_model_requests": 0
+}

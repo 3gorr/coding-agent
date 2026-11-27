@@ -13,19 +13,31 @@ exhausted. When a call is denied, read the reason in the tool result and choose 
 The Bash tool runs ONLY these exact commands (no pipes, redirects, quotes or other shell syntax):
 {commands}
 Pass cwd "." to run a command in the workspace root.
-Never modify test files unless the user explicitly asks for it."""
+Never modify test files unless the user explicitly asks for it.
+A tool call returns its result on the next turn. Read input data and inspect the returned
+content BEFORE proposing a write that depends on it. Calls in the same batch cannot use
+each other's results. write_file writes its content argument literally; it does not execute
+Python, shell commands, placeholders or pseudocode. Pass the actual final file contents.
+For adding new lines, use append_lines with an array of line strings; it inserts the separator automatically.
+For raw text concatenation only, use append_file. Read the resulting file back afterwards.
+Use read_file to inspect file contents. Never use Bash cat; it is not an allowed command.
+After writing a file, read it back to check it. For JSON output use write_json with an object for named report fields, or an array for a collection.
+Files ending in .json must contain valid JSON.
+After fixing code, run tests after the last change. A skill load is preparation, not task completion.
+When finish_run is available, call it after completing the work and checks.
+Do the task with tools before responding. A final answer reports completed actions, not intentions."""
 
     if not use_plan:
         return common + """
 
-Use the tools to complete the user's task, verify the result with Bash, then reply with a
+Use the tools to complete the user's task, verify data files with read_file and code changes with allowed tests, then reply with a
 short final summary WITHOUT tool calls."""
 
     return common + """
 
 The work has two phases.
 
-1) PLANNING. Only list_files and read_file are available. Study the project, then call
+1) PLANNING. Only read-only tools, skill loading and submit_plan are available. Study the project, then call
    submit_plan exactly once with a structured plan: goal, ordered steps, risks, assumptions
    and done_criteria. Do not try to modify files during planning.
    Every step becomes a task tracked by the runtime. Each step needs:

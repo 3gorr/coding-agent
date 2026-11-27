@@ -1,0 +1,37 @@
+{
+  "hypothesis": "Relevant skills reduce omitted verification steps and improve outcome reliability at a possible token cost.",
+  "model": "qwen2.5:1.5b",
+  "temperature": 0,
+  "trials_per_version": 1,
+  "cases": [
+    {
+      "id": "plain",
+      "skill": null,
+      "required": [
+        "read_file",
+        "write_file"
+      ],
+      "prompt": "Read words.txt and save uppercase.txt with the same lines converted to uppercase. Verify the saved file."
+    }
+  ],
+  "skills": {
+    "A": null,
+    "B": "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/work/native-smoke/skills_B"
+  },
+  "mode": "auto",
+  "plan": false,
+  "approval_policy": "allow policy-approved writes; no manual intervention",
+  "usage_source": "model API",
+  "source": "frozen local fixtures + read-only MCP",
+  "checker_sha256": {
+    "plain": "048d0057bab7f192c02a9e04d7fdc2a7d5f2cabb94b1046d7e3794853703bc0c"
+  },
+  "skill_sha256": {
+    "A": {},
+    "B": {
+      "project-report/SKILL.md": "17c0f9157f16cc6cf7f025b9acb4699365d4e597ea29c1af4b5fde10b5edfa92",
+      "investigate-test-failure/SKILL.md": "eb58e9a172eb3492775faca888749b873eb8adeab80f7abcb873a0331b5a5c22",
+      "weekly-study-plan/SKILL.md": "63f045d4b81cc08b9dd3de9bb37ab9d5beb9c1171d9ff167214aad6e0eec7323"
+    }
+  }
+}

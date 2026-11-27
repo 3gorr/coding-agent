@@ -1,0 +1,4 @@
+total: 10
+open_count: 3
+closed_count: 7
+open_ids: ['task1', 'task2', 'task3']

@@ -1,0 +1,24 @@
+[model] запрос 1/20 (фаза execution)
+[model] tool calls: write_file
+[tool] write_file({"path": "note.txt", "content": "alpha"}) -> ok
+[model] запрос 2/20 (фаза execution)
+[runtime] Completion rejected: Read back note.txt with read_file after the last write and inspect the actual content.
+[model] запрос 3/20 (фаза execution)
+[model] tool calls: read_file
+[tool] read_file({"path": "note.txt"}) -> ok
+[model] запрос 4/20 (фаза execution)
+[run 690d157893b9] статус: finished; бюджет: model_requests: 4/20, tool_calls: 2/30, side_effects: 1/10, output_bytes: 219/120000
+Финальный ответ модели:
+Read back note.txt, which contains exactly alpha. All actions completed successfully.
+[model] запрос 1/20 (фаза execution)
+[model] tool calls: append_lines
+[tool] append_lines({"path": "note.txt", "lines": ["beta"]}) -> ok
+[model] запрос 2/20 (фаза execution)
+[runtime] Completion rejected: Read back note.txt with read_file after the last write and inspect the actual content.
+[model] запрос 3/20 (фаза execution)
+[model] tool calls: read_file
+[tool] read_file({"path": "note.txt"}) -> ok
+[model] запрос 4/20 (фаза execution)
+[run 35d9ca925bf8] статус: finished; бюджет: model_requests: 4/20, tool_calls: 2/30, side_effects: 1/10, output_bytes: 232/120000
+Финальный ответ модели:
+Read back note.txt, which now contains alpha\nbeta. All actions completed successfully.

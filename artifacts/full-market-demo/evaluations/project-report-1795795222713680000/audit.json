@@ -1,0 +1,19 @@
+{
+  "trials": 30,
+  "sessions": 30,
+  "runs": 30,
+  "initial_states_identical": true,
+  "runtime_hashes_match": false,
+  "runtime_snapshot_verified": true,
+  "changed_since_eval": [
+    "agent/gui.py"
+  ],
+  "checker_hashes_match": true,
+  "skills_frozen": true,
+  "api_usage_verified": true,
+  "a_has_no_skills": false,
+  "outcome_passes": {
+    "A": 15,
+    "B": 15
+  }
+}

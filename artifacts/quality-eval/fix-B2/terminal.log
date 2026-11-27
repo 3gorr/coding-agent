@@ -1,0 +1,17 @@
+[model] запрос 1/20 (фаза execution)
+[model] tool calls: load_skill
+[skills] Loaded: investigate-test-failure
+[tool] load_skill({"skill_name": "investigate-test-failure"}) -> ok
+[model] запрос 2/20 (фаза execution)
+[model] tool calls: list_files
+[tool] list_files({"path": "."}) -> ok
+[model] запрос 3/20 (фаза execution)
+[model] tool calls: read_file
+[tool] read_file({"path": "calc.py"}) -> ok
+[model] запрос 4/20 (фаза execution)
+[model] tool calls: read_file
+[tool] read_file({"path": "test_calc.py"}) -> ok
+[model] запрос 5/20 (фаза execution)
+[model] tool calls: Bash
+[tool] Bash({"command": "python3 -m unittest -v", "cwd": "."}) -> exit_code=1
+[model] запрос 6/20 (фаза execution)

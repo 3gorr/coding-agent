@@ -1,0 +1,24 @@
+[
+  {
+    "case_id": "fix",
+    "version": "A",
+    "passed": 3,
+    "trials": 3,
+    "routing_errors": 0,
+    "action_errors": 0,
+    "mean_input_tokens": 10877.0,
+    "mean_output_tokens": 247.0,
+    "usage_complete_trials": 3
+  },
+  {
+    "case_id": "fix",
+    "version": "B",
+    "passed": 3,
+    "trials": 3,
+    "routing_errors": 0,
+    "action_errors": 0,
+    "mean_input_tokens": 20278.0,
+    "mean_output_tokens": 568.0,
+    "usage_complete_trials": 3
+  }
+]

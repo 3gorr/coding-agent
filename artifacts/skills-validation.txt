@@ -1,0 +1,3 @@
+quick_validate.py: investigate-test-failure PASS
+quick_validate.py: project-report PASS
+quick_validate.py: weekly-study-plan PASS

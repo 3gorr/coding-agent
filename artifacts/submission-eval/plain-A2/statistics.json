@@ -1,0 +1,28 @@
+{
+  "run_ids": [
+    "ebac42f637ac"
+  ],
+  "skill_activations": {},
+  "tool_calls": {
+    "read_file": 1,
+    "write_file": 2,
+    "append_lines": 2,
+    "finish_run": 16
+  },
+  "tool_executions": {
+    "read_file": 1,
+    "write_file": 1,
+    "append_lines": 1,
+    "finish_run": 16
+  },
+  "mcp_calls": {},
+  "unique_skills": 0,
+  "unique_tools": 4,
+  "model_requests": 20,
+  "input_tokens": 60440,
+  "output_tokens": 2547,
+  "usage_status": "complete",
+  "usage_missing_requests": 0,
+  "cached_tokens_included_in_input": true,
+  "doctor_model_requests": 0
+}

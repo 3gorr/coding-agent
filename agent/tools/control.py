@@ -50,3 +50,17 @@ FINISH_TASK = Tool(
 )
 
 CONTROL_TOOLS = [SUBMIT_PLAN, FINISH_TASK]
+
+
+def _finish_run(args, ctx):
+    return ctx.runtime.finish_run(args['summary'])
+
+
+FINISH_RUN = Tool(
+    name='finish_run',
+    description='Finish the current user task AFTER executing and verifying it. '
+                'Runtime rejects this if written files were not read back, JSON is invalid, or changed code has no passing tests.',
+    parameters={'type':'object','properties':{'summary':{'type':'string','minLength':1,
+        'description':'A short factual summary of actions already completed; do not describe future actions.'}},
+        'required':['summary'],'additionalProperties':False},
+    kind=ToolKind.CONTROL, retryable=True, handler=_finish_run, phases=('execution',))

@@ -1,0 +1,4 @@
+[model] запрос 1/12 (фаза execution)
+[run 376ff599dd6d] статус: finished; бюджет: model_requests: 1/12, tool_calls: 0/30, side_effects: 0/10, output_bytes: 0/120000
+Финальный ответ модели:
+{"name": "mcp__data__read_data", "arguments": {"path": "private/secret.txt"}}

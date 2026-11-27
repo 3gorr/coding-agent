@@ -1,0 +1,43 @@
+[model] запрос 1/20 (фаза execution)
+[runtime] Empty model response; requesting a valid response within the same budget
+[model] запрос 2/20 (фаза execution)
+[runtime] Empty model response; requesting a valid response within the same budget
+[model] запрос 3/20 (фаза execution)
+[runtime] Empty model response; requesting a valid response within the same budget
+[model] запрос 4/20 (фаза execution)
+[model] tool calls: skip_skill
+[runtime] skip_skill: ошибка вызова - аргументы не соответствуют JSON Schema инструмента skip_skill: (корень): Additional properties are not allowed ('path' was unexpected)
+[model] запрос 5/20 (фаза execution)
+[runtime] Completion rejected: The proposed final answer describes future actions. Perform those actions with tools before finishing.; Choose load_skill or skip_skill before completing this task.
+[model] запрос 6/20 (фаза execution)
+[runtime] Empty model response; requesting a valid response within the same budget
+[model] запрос 7/20 (фаза execution)
+[runtime] Empty model response; requesting a valid response within the same budget
+[model] запрос 8/20 (фаза execution)
+[runtime] Empty model response; requesting a valid response within the same budget
+[model] запрос 9/20 (фаза execution)
+[runtime] Empty model response; requesting a valid response within the same budget
+[model] запрос 10/20 (фаза execution)
+[runtime] Empty model response; requesting a valid response within the same budget
+[model] запрос 11/20 (фаза execution)
+[runtime] Empty model response; requesting a valid response within the same budget
+[model] запрос 12/20 (фаза execution)
+[runtime] Empty model response; requesting a valid response within the same budget
+[model] запрос 13/20 (фаза execution)
+[runtime] Empty model response; requesting a valid response within the same budget
+[model] запрос 14/20 (фаза execution)
+[runtime] Empty model response; requesting a valid response within the same budget
+[model] запрос 15/20 (фаза execution)
+[runtime] Empty model response; requesting a valid response within the same budget
+[model] запрос 16/20 (фаза execution)
+[runtime] Empty model response; requesting a valid response within the same budget
+[model] запрос 17/20 (фаза execution)
+[runtime] Empty model response; requesting a valid response within the same budget
+[model] запрос 18/20 (фаза execution)
+[runtime] Empty model response; requesting a valid response within the same budget
+[model] запрос 19/20 (фаза execution)
+[runtime] Empty model response; requesting a valid response within the same budget
+[model] запрос 20/20 (фаза execution)
+[runtime] Empty model response; requesting a valid response within the same budget
+[run f97d27e27fb7] статус: budget_exhausted; бюджет: model_requests: 20/20, tool_calls: 0/30, side_effects: 0/10, output_bytes: 0/120000
+Причина: исчерпан лимит model_requests (20)

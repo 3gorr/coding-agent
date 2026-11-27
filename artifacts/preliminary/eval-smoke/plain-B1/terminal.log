@@ -1,0 +1,4 @@
+[model] запрос 1/12 (фаза execution)
+[run a4062e6938d5] статус: model_error; бюджет: model_requests: 1/12, tool_calls: 0/30, side_effects: 0/10, output_bytes: 0/120000
+Причина: APITimeoutError: Request timed out.
+  продолжить: python -m agent resume a4062e6938d5

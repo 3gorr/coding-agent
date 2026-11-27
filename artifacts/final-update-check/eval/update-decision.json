@@ -1,0 +1,5 @@
+{
+  "applied": true,
+  "reason": "complete candidate checks passed without outcome regression",
+  "eval_output": "artifacts/final-update-check/eval"
+}

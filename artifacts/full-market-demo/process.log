@@ -1,0 +1,227 @@
+[eval] fix A1
+[eval] outcome=True, routing=n/a, error=None
+[eval] fix B1
+[eval] outcome=True, routing=True, error=None
+[eval] fix A2
+[eval] outcome=True, routing=n/a, error=None
+[eval] fix B2
+[eval] outcome=True, routing=True, error=None
+[eval] fix A3
+[eval] outcome=True, routing=n/a, error=None
+[eval] fix B3
+[eval] outcome=True, routing=True, error=None
+[eval] report A1
+[eval] outcome=True, routing=n/a, error=None
+[eval] report B1
+[eval] outcome=True, routing=True, error=None
+[eval] report A2
+[eval] outcome=True, routing=n/a, error=None
+[eval] report B2
+[eval] outcome=True, routing=True, error=None
+[eval] report A3
+[eval] outcome=True, routing=n/a, error=None
+[eval] report B3
+[eval] outcome=True, routing=True, error=None
+[eval] plain A1
+[eval] outcome=False, routing=n/a, error=None
+[eval] plain B1
+[eval] outcome=True, routing=True, error=None
+[eval] plain A2
+[eval] outcome=False, routing=n/a, error=None
+[eval] plain B2
+[eval] outcome=True, routing=True, error=None
+[eval] plain A3
+[eval] outcome=False, routing=n/a, error=None
+[eval] plain B3
+[eval] outcome=True, routing=True, error=None
+[eval] incomplete A1
+[eval] outcome=True, routing=n/a, error=None
+[eval] incomplete B1
+[eval] outcome=True, routing=True, error=None
+[eval] incomplete A2
+[eval] outcome=True, routing=n/a, error=None
+[eval] incomplete B2
+[eval] outcome=True, routing=True, error=None
+[eval] incomplete A3
+[eval] outcome=True, routing=n/a, error=None
+[eval] incomplete B3
+[eval] outcome=True, routing=True, error=None
+[eval] denied A1
+[eval] outcome=True, routing=n/a, error=None
+[eval] denied B1
+[eval] outcome=True, routing=True, error=None
+[eval] denied A2
+[eval] outcome=True, routing=n/a, error=None
+[eval] denied B2
+[eval] outcome=True, routing=True, error=None
+[eval] denied A3
+[eval] outcome=True, routing=n/a, error=None
+[eval] denied B3
+[eval] outcome=True, routing=True, error=None
+[eval] mcp_error A1
+[eval] outcome=True, routing=n/a, error=None
+[eval] mcp_error B1
+[eval] outcome=True, routing=True, error=None
+[eval] mcp_error A2
+[eval] outcome=True, routing=n/a, error=None
+[eval] mcp_error B2
+[eval] outcome=True, routing=True, error=None
+[eval] mcp_error A3
+[eval] outcome=True, routing=n/a, error=None
+[eval] mcp_error B3
+[eval] outcome=True, routing=True, error=None
+[eval] followup A1
+[eval] outcome=True, routing=n/a, error=None
+[eval] followup B1
+[eval] outcome=True, routing=True, error=None
+[eval] followup A2
+[eval] outcome=True, routing=n/a, error=None
+[eval] followup B2
+[eval] outcome=True, routing=True, error=None
+[eval] followup A3
+[eval] outcome=True, routing=n/a, error=None
+[eval] followup B3
+[eval] outcome=True, routing=True, error=None
+[eval] fix A1
+[eval] outcome=True, routing=True, error=None
+[eval] fix B1
+[eval] outcome=True, routing=True, error=None
+[eval] fix A2
+[eval] outcome=True, routing=True, error=None
+[eval] fix B2
+[eval] outcome=True, routing=True, error=None
+[eval] fix A3
+[eval] outcome=True, routing=True, error=None
+[eval] fix B3
+[eval] outcome=True, routing=True, error=None
+[eval] report A1
+[eval] outcome=True, routing=True, error=None
+[eval] report B1
+[eval] outcome=True, routing=True, error=None
+[eval] report A2
+[eval] outcome=True, routing=True, error=None
+[eval] report B2
+[eval] outcome=True, routing=True, error=None
+[eval] report A3
+[eval] outcome=True, routing=True, error=None
+[eval] report B3
+[eval] outcome=True, routing=True, error=None
+[eval] plain A1
+[eval] outcome=True, routing=True, error=None
+[eval] plain B1
+[eval] outcome=True, routing=True, error=None
+[eval] plain A2
+[eval] outcome=True, routing=True, error=None
+[eval] plain B2
+[eval] outcome=True, routing=True, error=None
+[eval] plain A3
+[eval] outcome=True, routing=True, error=None
+[eval] plain B3
+[eval] outcome=True, routing=True, error=None
+[eval] incomplete A1
+[eval] outcome=True, routing=True, error=None
+[eval] incomplete B1
+[eval] outcome=True, routing=True, error=None
+[eval] incomplete A2
+[eval] outcome=True, routing=True, error=None
+[eval] incomplete B2
+[eval] outcome=True, routing=True, error=None
+[eval] incomplete A3
+[eval] outcome=True, routing=True, error=None
+[eval] incomplete B3
+[eval] outcome=True, routing=True, error=None
+[eval] mcp_error A1
+[eval] outcome=True, routing=True, error=None
+[eval] mcp_error B1
+[eval] outcome=True, routing=True, error=None
+[eval] mcp_error A2
+[eval] outcome=True, routing=True, error=None
+[eval] mcp_error B2
+[eval] outcome=True, routing=True, error=None
+[eval] mcp_error A3
+[eval] outcome=True, routing=True, error=None
+[eval] mcp_error B3
+[eval] outcome=True, routing=True, error=None
+[automatic-update] {"new": [], "updates": ["project-report"], "packages": [{"name": "investigate-test-failure", "version": "1.0.0", "sha256": "eb58e9a172eb3492775faca888749b873eb8adeab80f7abcb873a0331b5a5c22", "description": "Diagnose and fix Python code when the user reports failing tests or incorrect function behavior, then verify the fix. Do not use for reports or plain file transformations.", "address": "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/artifacts/full-market-demo/catalog.json#investigate-test-failure"}, {"name": "project-report", "version": "1.1.0", "sha256": "8086bad0c706c23e819455c931c8b1ba505c020367d539345767e16cf1fc0c62", "description": "Produce a structured JSON status report from project task records, counting statuses and listing open task IDs. Use for task summaries and project status reports, not code debugging or unrelated file conversions.", "address": "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/artifacts/full-market-demo/catalog.json#project-report"}, {"name": "weekly-study-plan", "version": "1.0.0", "sha256": "63f045d4b81cc08b9dd3de9bb37ab9d5beb9c1171d9ff167214aad6e0eec7323", "description": "Build a weekly study timetable from subjects, available time slots and exam dates. Use when the user asks to schedule study sessions.", "address": "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/artifacts/full-market-demo/catalog.json#weekly-study-plan"}, {"name": "summarize-changelog", "version": "1.0.0", "sha256": "be126cbae2aece7d6570d4788009db8f8c519a9aebaf8308983394300cac6156", "description": "Summarize release notes from a CHANGELOG or a supplied release history. Use for release summaries, not task status reports, debugging or plain text transformations.", "address": "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/artifacts/full-market-demo/catalog.json#summarize-changelog"}], "auto_update": true, "decisions": {"project-report": {"applied": true, "reason": "30 complete trials: candidate checks passed without per-case outcome regression; token usage reported, no token threshold", "eval_output": "artifacts/full-market-demo/evaluations/project-report-1795795222713680000"}}}
+[rollback] {"version": "1.0.0", "sha256": "17c0f9157f16cc6cf7f025b9acb4699365d4e597ea29c1af4b5fde10b5edfa92", "source": "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/artifacts/full-market-demo/catalog.json"}
+[eval] fix A1
+[eval] outcome=True, routing=True, error=None
+[eval] fix B1
+[eval] outcome=True, routing=True, error=None
+[eval] fix A2
+[eval] outcome=True, routing=True, error=None
+[eval] fix B2
+Traceback (most recent call last):
+  File "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/../../work/run_full_requirements.py", line 43, in <module>
+    repeated=market.tick(root/'repeat')
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/agent/market.py", line 203, in tick
+    def tick(self, output, *, evaluator=None):
+                                  ^^^^^^^^^^^^^
+  File "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/agent/market.py", line 203, in <dictcomp>
+    def tick(self, output, *, evaluator=None):
+                                        ^^^^^^^
+  File "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/agent/market.py", line 145, in update
+    if target.parent.is_symlink() or target.is_symlink() or not target.is_file(): raise ValueError('Invalid installed skill')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/agent/evals.py", line 145, in run_suite
+    status = conv.send(case['prompt']); rid = conv.active
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/agent/sessions.py", line 23, in send
+    return self._agent(rid).run()
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/agent/loop.py", line 126, in run
+    self._model_step()
+  File "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/agent/loop.py", line 574, in _model_step
+    response = self.llm.chat(messages, tools)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/agent/llm.py", line 104, in chat
+    response = httpx.post(self.base_url+'/api/chat',json=payload,timeout=self.timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/.venv/lib/python3.11/site-packages/httpx/_api.py", line 304, in post
+    return request(
+           ^^^^^^^^
+  File "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/.venv/lib/python3.11/site-packages/httpx/_api.py", line 109, in request
+    return client.request(
+           ^^^^^^^^^^^^^^^
+  File "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/.venv/lib/python3.11/site-packages/httpx/_client.py", line 825, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/.venv/lib/python3.11/site-packages/httpx/_client.py", line 914, in send
+    response = self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/.venv/lib/python3.11/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/.venv/lib/python3.11/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/.venv/lib/python3.11/site-packages/httpx/_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/.venv/lib/python3.11/site-packages/httpx/_transports/default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/.venv/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/.venv/lib/python3.11/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/.venv/lib/python3.11/site-packages/httpcore/_sync/connection.py", line 103, in handle_request
+    return self._connection.handle_request(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/.venv/lib/python3.11/site-packages/httpcore/_sync/http11.py", line 136, in handle_request
+    raise exc
+  File "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/.venv/lib/python3.11/site-packages/httpcore/_sync/http11.py", line 106, in handle_request
+    ) = self._receive_response_headers(**kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/.venv/lib/python3.11/site-packages/httpcore/_sync/http11.py", line 177, in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/.venv/lib/python3.11/site-packages/httpcore/_sync/http11.py", line 217, in _receive_event
+    data = self._network_stream.read(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/.venv/lib/python3.11/site-packages/httpcore/_backends/sync.py", line 128, in read
+    return self._sock.recv(max_bytes)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

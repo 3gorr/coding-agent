@@ -1,0 +1,7 @@
+qt.qpa.fonts: Populating font family aliases took 59 ms. Replace uses of missing font family "Sans Serif" with one that exists to avoid this cost. 
+This plugin does not support propagateSizeHints()
+Traceback (most recent call last):
+  File "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/../../work/gui_full_demo.py", line 61, in <module>
+    assert store.session_runs(window.sid)[-1]['status']=='finished'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

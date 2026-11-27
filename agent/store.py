@@ -1,6 +1,7 @@
 import json
 import sqlite3
-import time
+from datetime import datetime, timezone
+from .redact import redact
 import uuid
 from contextlib import contextmanager
 from pathlib import Path
@@ -48,10 +49,11 @@ TASK_JSON = {"tools", "depends_on", "verification", "evidence", "start_hashes"}
 
 
 def now() -> str:
-    return time.strftime("%Y-%m-%d %H:%M:%S")
+    return datetime.now(timezone.utc).isoformat()
 
 
 def _encode(fields: dict, json_keys: set) -> dict:
+    fields = redact(fields)
     return {
         k: (json.dumps(v, ensure_ascii=False) if k in json_keys and v is not None else v)
         for k, v in fields.items()
@@ -77,6 +79,15 @@ class Store:
         self.conn.execute("PRAGMA synchronous=FULL")
         self.conn.executescript(SCHEMA)
         self._depth = 0
+        columns = {r[1] for r in self.conn.execute("PRAGMA table_info(runs)")}
+        if 'session_id' not in columns:
+            self.conn.execute("ALTER TABLE runs ADD COLUMN session_id TEXT")
+        self.conn.executescript("""
+        CREATE TABLE IF NOT EXISTS sessions (session_id TEXT PRIMARY KEY, created_at TEXT);
+        UPDATE runs SET session_id = run_id WHERE session_id IS NULL;
+        INSERT OR IGNORE INTO sessions (session_id, created_at)
+            SELECT session_id, created_at FROM runs;
+        """)
 
     def close(self) -> None:
         self.conn.close()
@@ -128,6 +139,8 @@ class Store:
 
     def create_run(self, **fields) -> str:
         run_id = uuid.uuid4().hex[:12]
+        if not fields.get("session_id"):
+            fields["session_id"] = self.create_session()
         stamp = now()
         self._insert("runs", _encode({"run_id": run_id, "created_at": stamp, "updated_at": stamp, **fields}, RUN_JSON))
         return run_id
@@ -151,7 +164,7 @@ class Store:
         ).fetchone()[0]
         self._insert("messages", {
             "run_id": run_id, "seq": seq, "phase": phase,
-            "body": json.dumps(message, ensure_ascii=False),
+            "body": json.dumps(redact(message), ensure_ascii=False),
         })
         return seq
 
@@ -204,7 +217,7 @@ class Store:
     def add_event(self, run_id: str, kind: str, **data) -> None:
         self._insert("events", {
             "run_id": run_id, "at": now(), "kind": kind,
-            "data": json.dumps(data, ensure_ascii=False),
+            "data": json.dumps(redact(data), ensure_ascii=False),
         })
 
     def events(self, run_id: str) -> list[dict]:
@@ -212,3 +225,16 @@ class Store:
             "SELECT * FROM events WHERE run_id = ? ORDER BY id", (run_id,)
         ).fetchall()
         return [{**dict(r), "data": json.loads(r["data"])} for r in rows]
+
+    def create_session(self):
+        sid = uuid.uuid4().hex[:12]
+        self.conn.execute("INSERT INTO sessions VALUES (?, ?)", (sid, now()))
+        return sid
+
+    def session_runs(self, session_id):
+        return self._select('runs', {'session_id': session_id}, 'rowid', RUN_JSON)
+
+    def export_events(self, run_id):
+        sid = self.get_run(run_id)['session_id']
+        return [{'id': e['id'], 'time': e['at'], 'session_id': sid, 'run_id': run_id,
+                 'type': e['kind'], 'data': e['data']} for e in self.events(run_id)]

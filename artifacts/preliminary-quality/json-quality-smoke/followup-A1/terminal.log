@@ -1,0 +1,62 @@
+[model] запрос 1/20 (фаза execution)
+[model] tool calls: write_file
+[tool] write_file({"path": "note.txt", "content": "alpha\n"}) -> ok
+[model] запрос 2/20 (фаза execution)
+[model] tool calls: mcp__data__read_data
+[tool] mcp__data__read_data({"path": "note.txt"}) -> ok
+[model] запрос 3/20 (фаза execution)
+[model] tool calls: mcp__data__delay
+[tool] mcp__data__delay({"seconds": 60}) -> ERROR: MCP error/timeout: TimeoutError
+[model] запрос 4/20 (фаза execution)
+[model] tool calls: mcp__data__fail
+[tool] mcp__data__fail({}) -> ERROR: Error executing tool fail: deliberate diagnostic failure
+[model] запрос 5/20 (фаза execution)
+[model] tool calls: mcp__data__fail
+[tool] mcp__data__fail({}) -> ERROR: Error executing tool fail: deliberate diagnostic failure
+[model] запрос 6/20 (фаза execution)
+[model] tool calls: mcp__data__fail
+[tool] mcp__data__fail({}) -> ERROR: Error executing tool fail: deliberate diagnostic failure
+[model] запрос 7/20 (фаза execution)
+[model] tool calls: mcp__data__fail
+[tool] mcp__data__fail({}) -> ERROR: Error executing tool fail: deliberate diagnostic failure
+[model] запрос 8/20 (фаза execution)
+[model] tool calls: mcp__data__fail
+[tool] mcp__data__fail({}) -> ERROR: Error executing tool fail: deliberate diagnostic failure
+[model] запрос 9/20 (фаза execution)
+[model] tool calls: mcp__data__fail
+[tool] mcp__data__fail({}) -> ERROR: Error executing tool fail: deliberate diagnostic failure
+[model] запрос 10/20 (фаза execution)
+[model] tool calls: mcp__data__fail
+[tool] mcp__data__fail({}) -> ERROR: Error executing tool fail: deliberate diagnostic failure
+[model] запрос 11/20 (фаза execution)
+[model] tool calls: mcp__data__fail
+[tool] mcp__data__fail({}) -> ERROR: Error executing tool fail: deliberate diagnostic failure
+[model] запрос 12/20 (фаза execution)
+[model] tool calls: mcp__data__fail
+[tool] mcp__data__fail({}) -> ERROR: Error executing tool fail: deliberate diagnostic failure
+[model] запрос 13/20 (фаза execution)
+[model] tool calls: mcp__data__fail
+[tool] mcp__data__fail({}) -> ERROR: Error executing tool fail: deliberate diagnostic failure
+[model] запрос 14/20 (фаза execution)
+[model] tool calls: mcp__data__fail
+[tool] mcp__data__fail({}) -> ERROR: Error executing tool fail: deliberate diagnostic failure
+[model] запрос 15/20 (фаза execution)
+[model] tool calls: mcp__data__fail
+[tool] mcp__data__fail({}) -> ERROR: Error executing tool fail: deliberate diagnostic failure
+[model] запрос 16/20 (фаза execution)
+[model] tool calls: mcp__data__fail
+[tool] mcp__data__fail({}) -> ERROR: Error executing tool fail: deliberate diagnostic failure
+[model] запрос 17/20 (фаза execution)
+[model] tool calls: mcp__data__fail
+[tool] mcp__data__fail({}) -> ERROR: Error executing tool fail: deliberate diagnostic failure
+[model] запрос 18/20 (фаза execution)
+[model] tool calls: mcp__data__fail
+[tool] mcp__data__fail({}) -> ERROR: Error executing tool fail: deliberate diagnostic failure
+[model] запрос 19/20 (фаза execution)
+[model] tool calls: mcp__data__fail
+[tool] mcp__data__fail({}) -> ERROR: Error executing tool fail: deliberate diagnostic failure
+[model] запрос 20/20 (фаза execution)
+[model] tool calls: mcp__data__fail
+[tool] mcp__data__fail({}) -> ERROR: Error executing tool fail: deliberate diagnostic failure
+[run 163de546ef16] статус: budget_exhausted; бюджет: model_requests: 20/20, tool_calls: 20/30, side_effects: 1/10, output_bytes: 3458/120000
+Причина: исчерпан лимит model_requests (20)

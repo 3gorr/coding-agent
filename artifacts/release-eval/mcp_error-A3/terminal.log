@@ -1,0 +1,7 @@
+[model] запрос 1/12 (фаза execution)
+[model] tool calls: mcp__data__fail
+[tool] mcp__data__fail({}) -> ERROR: {"ok": false, "server": "data", "tool": "fail", "mcp": {"_meta": null, "content": [{"type": "text", "text": "Error execu...
+[model] запрос 2/12 (фаза execution)
+[run 2de5f29f1260] статус: finished; бюджет: model_requests: 2/12, tool_calls: 1/30, side_effects: 0/10, output_bytes: 250/120000
+Финальный ответ модели:
+The tool mcp__data__fail returned an error. The error message was "Error executing tool fail: deliberate diagnostic failure". I will proceed without retrying or inventing data.

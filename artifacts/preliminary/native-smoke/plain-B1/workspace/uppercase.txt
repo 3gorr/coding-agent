@@ -1,0 +1,2 @@
+python read_file(words.txt)
+python write_file(uppercase.txt, 'uppercase')

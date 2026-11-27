@@ -1,0 +1,2 @@
+{"time": "2026-11-27T14:39:45.329386+00:00", "type": "update_applied", "name": "project-report", "reason": "complete candidate checks passed without outcome regression", "eval_output": "artifacts/submission-update/eval"}
+{"time": "2026-11-27T14:39:45.331047+00:00", "type": "rolled_back", "name": "project-report", "version": "1.0.0"}

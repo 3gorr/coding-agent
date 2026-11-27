@@ -38,6 +38,8 @@ class Policy:
         except (OSError, json.JSONDecodeError) as exc:
             raise PolicyConfigError(f"не удалось прочитать policy '{policy_path}': {exc}")
 
+        self.market_allow = self._str_list(data, "market", "allow")
+        self.mcp_allow = self._str_list(data, "mcp", "allow")
         self.cmd_allow = self._str_list(data, "commands", "allow")
         self.cmd_deny = self._str_list(data, "commands", "deny")
         self.dir_allow = [self._canon_dir(d) for d in self._str_list(data, "directories", "allow")]
@@ -107,6 +109,10 @@ class Policy:
             )
 
     def check(self, tool, args: dict, *, mode: str, phase: str) -> Decision:
+        if tool.name.startswith('market_') and tool.name not in self.market_allow:
+            return Decision('deny', 'Market tool is not in market.allow')
+        if tool.name.startswith('mcp__') and tool.name not in self.mcp_allow:
+            return Decision('deny', 'MCP tool is not in mcp.allow')
         if mode not in ("safe", "auto"):
             return Decision("deny", f"неизвестный режим '{mode}'")
         if phase == "planning" and tool.kind not in (ToolKind.READ, ToolKind.CONTROL):

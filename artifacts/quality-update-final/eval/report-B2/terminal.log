@@ -1,0 +1,5 @@
+[model] запрос 1/20 (фаза execution)
+[model] tool calls: load_skill
+[skills] Loaded: project-report
+[tool] load_skill({"skill_name": "project-report"}) -> ok
+[model] запрос 2/20 (фаза execution)

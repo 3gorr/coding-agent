@@ -1,0 +1,6 @@
+{
+  "is_complete": false,
+  "expected_trials": 36,
+  "completed_trials": 21,
+  "reason": "Interrupted after identifying a provider/routing bug; all recorded attempts retained."
+}

@@ -1,0 +1,5 @@
+{
+  "applied": true,
+  "reason": "30 complete trials: candidate checks passed without per-case outcome regression; token usage reported, no token threshold",
+  "eval_output": "artifacts/full-market-demo/evaluations/project-report-1795795222713680000"
+}

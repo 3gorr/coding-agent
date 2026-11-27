@@ -1,0 +1,26 @@
+{
+  "run_ids": [
+    "c7418fc23338"
+  ],
+  "skill_activations": {},
+  "tool_calls": {
+    "read_file": 2,
+    "Bash": 2,
+    "write_file": 1
+  },
+  "tool_executions": {
+    "read_file": 2,
+    "Bash": 2,
+    "write_file": 1
+  },
+  "mcp_calls": {},
+  "unique_skills": 0,
+  "unique_tools": 3,
+  "model_requests": 10,
+  "input_tokens": 18432,
+  "output_tokens": 569,
+  "usage_status": "complete",
+  "usage_missing_requests": 0,
+  "cached_tokens_included_in_input": true,
+  "doctor_model_requests": 0
+}

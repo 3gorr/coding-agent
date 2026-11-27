@@ -1,0 +1,6 @@
+{
+  "status": "interrupted",
+  "saved_trials": 0,
+  "expected_trials": 42,
+  "reason": "Final telemetry review: preserve partial usage and reset doctor read chains after all writes"
+}

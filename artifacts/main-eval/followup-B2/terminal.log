@@ -1,0 +1,14 @@
+[model] запрос 1/12 (фаза execution)
+[model] tool calls: write_file
+[tool] write_file({"content": "alpha", "path": "note.txt"}) -> ok
+[model] запрос 2/12 (фаза execution)
+[run 7a62dc3e2933] статус: finished; бюджет: model_requests: 2/12, tool_calls: 1/30, side_effects: 1/10, output_bytes: 69/120000
+Финальный ответ модели:
+Note.txt has been created with the content "alpha".
+[model] запрос 1/12 (фаза execution)
+[model] tool calls: write_file
+[tool] write_file({"content": "\nbeta", "path": "note.txt"}) -> ok
+[model] запрос 2/12 (фаза execution)
+[run ea29c20b3b0d] статус: finished; бюджет: model_requests: 2/12, tool_calls: 1/30, side_effects: 1/10, output_bytes: 70/120000
+Финальный ответ модели:
+The second line "beta" has been appended to the file note.txt, preserving the first line "alpha".

@@ -4,7 +4,7 @@ import sys
 
 from .budget import format_budget, load_budget_config
 from .crash import CrashPoints
-from .llm import LLMError, OpenAIChatClient, ScriptedLLM
+from .llm import LLMError, configured_client, ScriptedLLM
 from .loop import Agent, UserError
 from .plan import render_plan
 from .policy import PolicyConfigError
@@ -19,7 +19,7 @@ def _out(text: str) -> None:
 def _llm(args):
     if args.scripted:
         return ScriptedLLM.from_file(args.scripted)
-    return OpenAIChatClient()
+    return configured_client()
 
 
 def _agent(store, args, run_id: str) -> Agent:
@@ -27,7 +27,8 @@ def _agent(store, args, run_id: str) -> Agent:
 
 
 def _parser() -> argparse.ArgumentParser:
-    p = argparse.ArgumentParser(prog="python -m agent", description="Учебный coding agent с tool calling")
+    p = argparse.ArgumentParser(prog="python -m agent", description="Учебный coding agent с tool calling",
+        epilog="Agent Lab: chat, gui, eval, doctor, stats, events, market, setup. Используйте COMMAND --help.")
     p.add_argument("--db", default=".agent/runs.db", help="файл SQLite с состоянием запусков")
     p.add_argument("--scripted", metavar="FILE",
                    help="демо без LLM: ответы модели берутся из JSON-сценария")
@@ -36,6 +37,7 @@ def _parser() -> argparse.ArgumentParser:
     r = sub.add_parser("run", help="новый запуск агента")
     r.add_argument("task", help="задача для агента")
     r.add_argument("--mode", choices=["safe", "auto"], default="safe")
+    r.add_argument("--verify", action="store_true", help="проверять фактическое завершение задач без плана")
     r.add_argument("--no-plan", action="store_true", help="без Plan Mode и задач")
     r.add_argument("--workspace", default="workspace")
     r.add_argument("--policy", default="config/policy.json")
@@ -75,6 +77,10 @@ def _parser() -> argparse.ArgumentParser:
 
 
 def main(argv=None) -> int:
+    from .workbench_cli import COMMANDS, main as workbench
+    effective = list(sys.argv[1:] if argv is None else argv)
+    if effective and effective[0] in COMMANDS:
+        return workbench(effective)
     args = _parser().parse_args(argv)
     store = Store(args.db)
     try:
@@ -92,7 +98,7 @@ def _dispatch(store, args) -> int:
         run_id = Agent.create_run(
             store, args.task, workspace=args.workspace, policy_path=args.policy,
             mode=args.mode, use_plan=not args.no_plan,
-            budget=load_budget_config(args.budget), bash_timeout=args.bash_timeout,
+            budget=load_budget_config(args.budget), bash_timeout=args.bash_timeout, completion_guard=args.verify,
         )
         _out(f"run_id: {run_id}")
         Agent(store, run_id, llm, crash=CrashPoints.from_env(), out=_out).run()

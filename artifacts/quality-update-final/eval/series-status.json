@@ -1,0 +1,6 @@
+{
+  "is_complete": false,
+  "completed_trials": 9,
+  "expected_trials": 18,
+  "profile": "before line-boundary fix; all outcomes retained"
+}

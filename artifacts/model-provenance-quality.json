@@ -1,0 +1,15 @@
+{
+  "model": "qwen2.5:7b",
+  "source": "https://registry.ollama.ai/v2/library/qwen2.5/manifests/7b",
+  "weights_sha256": "2bada8a7450677000f678be90653b85d364de7db25eb5ea54136ada5f3933730",
+  "template_sha256": "eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175",
+  "installation": "Downloaded with verified HTTPS and SHA-256; imported with the official template because ollama pull had TLS timeouts.",
+  "ollama_manifest_digest": "f0148a86b572439354cc982856156db467776e377278263c7dbca87968ceabe9",
+  "parameters": {
+    "stop": [
+      "<|im_start|>",
+      "<|im_end|>"
+    ]
+  },
+  "system": "You are Qwen, created by Alibaba Cloud. You are a helpful assistant."
+}

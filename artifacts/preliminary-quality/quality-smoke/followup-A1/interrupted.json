@@ -1,0 +1,9 @@
+{
+  "diagnostic_only": true,
+  "is_complete": false,
+  "error": "diagnostic_probe_interrupted_after_provider_change",
+  "runs": [
+    "dbce1c6f3350",
+    "e52051b2d033"
+  ]
+}

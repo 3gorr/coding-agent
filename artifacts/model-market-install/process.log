@@ -1,0 +1,19 @@
+[model] запрос 1/40 (фаза execution)
+[model] tool calls: skip_skill
+[tool] skip_skill({"is_applicable": false}) -> ok
+[model] запрос 2/40 (фаза execution)
+[model] tool calls: market_search
+[tool] market_search({"query": "release notes summary"}) -> ok
+[model] запрос 3/40 (фаза execution)
+[run ded59170fa54] статус: finished; бюджет: model_requests: 3/40, tool_calls: 2/80, side_effects: 0/20, output_bytes: 238/300000
+Финальный ответ модели:
+It seems there are no relevant packages available in the market for summarizing release notes. Let's proceed with the task using the available work tools.
+
+The name and source of the package will be reported as requested, even though no package was found.
+
+Summary: No relevant package was found in the market for summarizing release notes. The task will proceed using the available work tools. Reported package name: None, Source: Market search for "release notes summary" returned no results.
+Traceback (most recent call last):
+  File "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/../../work/model_market_demo.py", line 28, in <module>
+    assert status=='finished' and 'summarize-changelog' in installed
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

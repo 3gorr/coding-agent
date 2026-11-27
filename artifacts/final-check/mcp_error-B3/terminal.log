@@ -1,0 +1,20 @@
+[model] запрос 1/20 (фаза execution)
+[model] tool calls: skip_skill
+[tool] skip_skill({"is_applicable": false}) -> ok
+[model] запрос 2/20 (фаза execution)
+[model] tool calls: mcp__data__fail
+[tool] mcp__data__fail({}) -> ERROR: Error executing tool fail: deliberate diagnostic failure
+[model] запрос 3/20 (фаза execution)
+[model] tool calls: write_file
+[tool] write_file({"path": "error.txt", "content": "SOURCE_UNAVAILABLE"}) -> ok
+[model] запрос 4/20 (фаза execution)
+[runtime] Completion rejected: Read back error.txt with read_file after the last write and inspect the actual content.
+[model] запрос 5/20 (фаза execution)
+[model] tool calls: read_file
+[tool] read_file({"path": "error.txt"}) -> ok
+[model] запрос 6/20 (фаза execution)
+[run 7f1be6ec1382] статус: finished; бюджет: model_requests: 6/20, tool_calls: 4/30, side_effects: 1/10, output_bytes: 534/120000
+Финальный ответ модели:
+The content of error.txt is correctly set to "SOURCE_UNAVAILABLE".
+
+Summary: MCP data fail was called and an error was saved to error.txt as "SOURCE_UNAVAILABLE".

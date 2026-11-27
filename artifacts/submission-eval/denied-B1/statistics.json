@@ -1,0 +1,28 @@
+{
+  "run_ids": [
+    "de2dafe6635a"
+  ],
+  "skill_activations": {},
+  "tool_calls": {
+    "skip_skill": 1,
+    "list_files": 1,
+    "Bash": 1,
+    "read_file": 1
+  },
+  "tool_executions": {
+    "skip_skill": 1,
+    "list_files": 1,
+    "Bash": 1,
+    "read_file": 1
+  },
+  "mcp_calls": {},
+  "unique_skills": 0,
+  "unique_tools": 4,
+  "model_requests": 5,
+  "input_tokens": 9770,
+  "output_tokens": 509,
+  "usage_status": "complete",
+  "usage_missing_requests": 0,
+  "cached_tokens_included_in_input": true,
+  "doctor_model_requests": 0
+}

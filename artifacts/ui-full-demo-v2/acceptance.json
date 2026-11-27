@@ -1,0 +1,15 @@
+{
+  "model": "qwen2.5:7b",
+  "session_id": "67bf83ac2951",
+  "runs": [
+    "6641154c1f2d",
+    "4abba4984920"
+  ],
+  "actual_llm": true,
+  "report_checked": true,
+  "approval_count": 2,
+  "saved_session_reopened": true,
+  "skill_installed_and_toggled": true,
+  "mcp_discovery": true,
+  "update_report": "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/artifacts/full-market-demo/evaluations/project-report-1795795222713680000"
+}

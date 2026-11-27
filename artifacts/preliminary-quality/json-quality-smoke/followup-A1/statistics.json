@@ -1,0 +1,32 @@
+{
+  "run_ids": [
+    "163de546ef16"
+  ],
+  "skill_activations": {},
+  "tool_calls": {
+    "write_file": 1,
+    "mcp__data__read_data": 1,
+    "mcp__data__delay": 1,
+    "mcp__data__fail": 17
+  },
+  "tool_executions": {
+    "write_file": 1,
+    "mcp__data__read_data": 1,
+    "mcp__data__delay": 1,
+    "mcp__data__fail": 17
+  },
+  "mcp_calls": {
+    "data/read_data": 1,
+    "data/delay": 1,
+    "data/fail": 17
+  },
+  "unique_skills": 0,
+  "unique_tools": 4,
+  "model_requests": 20,
+  "input_tokens": 41811,
+  "output_tokens": 450,
+  "usage_status": "complete",
+  "usage_missing_requests": 0,
+  "cached_tokens_included_in_input": true,
+  "doctor_model_requests": 0
+}

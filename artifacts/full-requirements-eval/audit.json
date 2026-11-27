@@ -1,0 +1,20 @@
+{
+  "trials": 42,
+  "sessions": 42,
+  "runs": 48,
+  "initial_states_identical": true,
+  "runtime_hashes_match": false,
+  "runtime_snapshot_verified": true,
+  "changed_since_eval": [
+    "agent/market.py",
+    "agent/gui.py"
+  ],
+  "checker_hashes_match": true,
+  "skills_frozen": true,
+  "api_usage_verified": true,
+  "a_has_no_skills": true,
+  "outcome_passes": {
+    "A": 18,
+    "B": 21
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "run_ids": [
+    "c43d2ea58fda"
+  ],
+  "skill_activations": {},
+  "tool_calls": {
+    "skip_skill": 1,
+    "read_file": 2,
+    "write_file": 1
+  },
+  "tool_executions": {
+    "skip_skill": 1,
+    "read_file": 2,
+    "write_file": 1
+  },
+  "mcp_calls": {},
+  "unique_skills": 0,
+  "unique_tools": 3,
+  "model_requests": 5,
+  "input_tokens": 8729,
+  "output_tokens": 135,
+  "usage_status": "complete",
+  "usage_missing_requests": 0,
+  "cached_tokens_included_in_input": true,
+  "doctor_model_requests": 0
+}

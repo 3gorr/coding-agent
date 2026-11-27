@@ -1,0 +1,23 @@
+{
+  "run_ids": [
+    "c76d6ff6937c",
+    "4fb827774dfa"
+  ],
+  "skill_activations": {},
+  "tool_calls": {
+    "write_file": 2
+  },
+  "tool_executions": {
+    "write_file": 2
+  },
+  "mcp_calls": {},
+  "unique_skills": 0,
+  "unique_tools": 1,
+  "model_requests": 4,
+  "input_tokens": 3979,
+  "output_tokens": 109,
+  "usage_status": "complete",
+  "usage_missing_requests": 0,
+  "cached_tokens_included_in_input": true,
+  "doctor_model_requests": 0
+}

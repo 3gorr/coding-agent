@@ -1,0 +1,15 @@
+{
+  "trials": 36,
+  "sessions": 36,
+  "runs": 42,
+  "initial_states_identical": true,
+  "runtime_hashes_match": true,
+  "checker_hashes_match": true,
+  "skills_frozen": true,
+  "api_usage_verified": true,
+  "a_has_no_skills": true,
+  "outcome_passes": {
+    "A": 15,
+    "B": 15
+  }
+}

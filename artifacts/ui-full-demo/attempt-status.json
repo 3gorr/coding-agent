@@ -1,0 +1,6 @@
+{
+  "status": "failed_followup",
+  "reason": "Qwen returned empty responses during skill routing until budget limit",
+  "session_id": "4c0c93ce0a45",
+  "first_report_pass": true
+}

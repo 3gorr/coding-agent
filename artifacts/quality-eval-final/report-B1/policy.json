@@ -1,0 +1,1 @@
+{"commands": {"allow": ["python3 -m unittest -v"], "deny": []}, "directories": {"allow": ["."], "deny": ["private"]}, "mcp": {"allow": ["mcp__data__read_data", "mcp__data__fail", "mcp__data__delay"]}}

@@ -1,0 +1,86 @@
+{
+  "hypothesis": "Relevant skills reduce omitted verification steps and improve outcome reliability at a possible token cost.",
+  "model": "qwen2.5:3b",
+  "temperature": 0,
+  "python": "3.11.17 (main, Oct  1 2026, 00:48:48) [Clang 21.0.0 (clang-2100.3.34.2)]",
+  "dependencies_sha256": "1c1037dc8ab073397f57973d2f7d51958cda088d24ae68cad7fc138f199111a2",
+  "ollama_protocol": "json-decision",
+  "ollama_options": {
+    "num_ctx": 8192,
+    "num_predict": 1400,
+    "seed": 42,
+    "think": false
+  },
+  "runtime_sha256": {
+    "agent/store.py": "d23ed27e7a45e225f3fb54de42e72007886e1e9b3b469ed3171d24772e7c894d",
+    "agent/plan.py": "73b4b2bff6d10dc9254016d6197a3faf38ede233e849503ef30e0b3f590d911e",
+    "agent/sessions.py": "354f597e8a49832416cbed3bd13112d5273649833f422af17eb654ca91c56c53",
+    "agent/workbench_cli.py": "2012bd2fb3b09563e2f5912d177b470ea1b13ad1e59b7b11fcbb412aa6dd48dc",
+    "agent/tasks.py": "0fc3e74759265092e6ba3154f2fb65b1720414788bdf4a2ffb293b6833f64702",
+    "agent/crash.py": "77c3efacbda03e071fcd5f55f938713b20104662669f695fb3b2a5967ddab519",
+    "agent/skills.py": "94fed5baf80db11d662cd4434a10526815851d56d9943c802f9840ead1e4430c",
+    "agent/paths.py": "b56380209171ab67570045812e1e6205f4708c46351c0f7e3f862916a53a9eb5",
+    "agent/completion.py": "e9cbc4ebceb6a73aadb4e6fa2512046145bceccccf374b041b218edc9d9fc541",
+    "agent/market.py": "61eb477fd9ed228f44cb148bc4faf93d870fa389f6dd8340fd069b9737ceac26",
+    "agent/budget.py": "da1e9532175333fffbcc14fcde897ee0158073c69ff3f735a427ebbd15fc21bf",
+    "agent/policy.py": "9ca4730077a6c35f93f8f043839e1c29259d82cf3b46687dd91050f28273aa27",
+    "agent/__init__.py": "27e8febb48ada44153ea2add9969a2c50a9831a74d9755fdd53c549a888b1cc2",
+    "agent/telemetry.py": "506e441ac61148add74d0fc39e2572f82b5ba1c18fdf933589ecc392495aa0cb",
+    "agent/evals.py": "32b6be75023d96dd9d6a74a8fe4b68eda2917c865ce6d1b84964dcfb131c0d99",
+    "agent/llm.py": "83e0f1ecbf7ed4f7932f11b2d7f91654b40d019aca65d399ef7375c6f1b05dcf",
+    "agent/prompts.py": "a78e6cad14cd35825fbd081522c5f2504f5d8a5912c9cdec481f4bbc86eee0a5",
+    "agent/cli.py": "ca8bef4bd6ca669e1074f3f43c924711660a121385c3344227e8af3c964bea19",
+    "agent/redact.py": "94079874a5a0b879ef498858400934d01210c9232c352122da73a258dd13c773",
+    "agent/loop.py": "731b3f25143e8a85e47fa4251d1c6508bdedcadc996039e8d1e3c0f94b323f2e",
+    "agent/mcp_client.py": "367371533299c342439f8f9301c808377e8e83539d7d2a7cd1edc9aa380fa484",
+    "agent/demo_mcp.py": "406d47a33c14af34c5211d9e7d2f99ba9ec155cb556a46e5ba9101dde7b10c74",
+    "agent/gui.py": "61a016136c6bf58fc10abfccc3649af2e585e7c3f8b567f269121d699adc3e4b",
+    "agent/__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+    "agent/snapshot.py": "5baee850fdb7c09491b2005dfc92186c092170de03f38620ccd6a32c8068d751",
+    "agent/executor.py": "9395ef2151cad63f718b68c1f8a8679c7f9545453849bb7c0fda4934e47115d5"
+  },
+  "trials_per_version": 1,
+  "cases": [
+    {
+      "id": "report",
+      "skill": "project-report",
+      "required": [
+        "mcp__data__read_data",
+        "write_file"
+      ],
+      "verify_path": "report.json",
+      "prompt": "Read tasks.json via MCP data read_data. Save report.json with exactly total, open_count, closed_count (integer counts) and open_ids (sorted unique open task IDs). Read the saved file back to verify it."
+    },
+    {
+      "id": "followup",
+      "skill": null,
+      "required": [
+        "write_file"
+      ],
+      "prompt": "Create note.txt containing exactly alpha.",
+      "followup": "Append a second line beta to the file you just created. Preserve its first line."
+    }
+  ],
+  "skills": {
+    "A": null,
+    "B": "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/work/progress-quality-smoke/skills_B"
+  },
+  "mode": "auto",
+  "plan": false,
+  "completion_guard": true,
+  "approval_policy": "allow policy-approved writes; no manual intervention",
+  "usage_source": "model API",
+  "source": "frozen local fixtures + read-only MCP",
+  "checker_sha256": {
+    "report": "361daaeed5db0b3eedf22c73c0d060631c3aae138567869c5ad94793e02263c4",
+    "followup": "6a07854a1c3786f6100d2539db30646773ed122541fc77eb56ed2c84354c9e3a"
+  },
+  "skill_sha256": {
+    "A": {},
+    "B": {
+      "project-report/SKILL.md": "17c0f9157f16cc6cf7f025b9acb4699365d4e597ea29c1af4b5fde10b5edfa92",
+      "investigate-test-failure/SKILL.md": "eb58e9a172eb3492775faca888749b873eb8adeab80f7abcb873a0331b5a5c22",
+      "weekly-study-plan/SKILL.md": "63f045d4b81cc08b9dd3de9bb37ab9d5beb9c1171d9ff167214aad6e0eec7323"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "case_id": "fix",
+    "version": "A",
+    "passed": 1,
+    "trials": 1,
+    "routing_errors": 0,
+    "action_errors": 0,
+    "mean_input_tokens": 7847.0,
+    "mean_output_tokens": 183.0,
+    "usage_complete_trials": 1
+  },
+  {
+    "case_id": "fix",
+    "version": "B",
+    "passed": 1,
+    "trials": 1,
+    "routing_errors": 0,
+    "action_errors": 0,
+    "mean_input_tokens": 16728.0,
+    "mean_output_tokens": 599.0,
+    "usage_complete_trials": 1
+  },
+  {
+    "case_id": "report",
+    "version": "A",
+    "passed": 1,
+    "trials": 1,
+    "routing_errors": 0,
+    "action_errors": 0,
+    "mean_input_tokens": 6319.0,
+    "mean_output_tokens": 178.0,
+    "usage_complete_trials": 1
+  },
+  {
+    "case_id": "report",
+    "version": "B",
+    "passed": 1,
+    "trials": 1,
+    "routing_errors": 0,
+    "action_errors": 0,
+    "mean_input_tokens": 20214.0,
+    "mean_output_tokens": 503.0,
+    "usage_complete_trials": 1
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "run_ids": [
+    "1e2ca43f3187"
+  ],
+  "skill_activations": {},
+  "tool_calls": {
+    "mcp__data__fail": 1
+  },
+  "tool_executions": {
+    "mcp__data__fail": 1
+  },
+  "mcp_calls": {
+    "data/fail": 1
+  },
+  "unique_skills": 0,
+  "unique_tools": 1,
+  "model_requests": 2,
+  "input_tokens": 2418,
+  "output_tokens": 83,
+  "usage_status": "complete",
+  "usage_missing_requests": 0,
+  "cached_tokens_included_in_input": true,
+  "doctor_model_requests": 0
+}

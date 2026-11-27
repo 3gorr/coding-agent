@@ -1,0 +1,67 @@
+{
+  "session_id": "68078653f877",
+  "statistics": {
+    "run_ids": [
+      "67b798b65f6e"
+    ],
+    "skill_activations": {
+      "investigate-test-failure": 1
+    },
+    "tool_calls": {
+      "load_skill": 1
+    },
+    "tool_executions": {
+      "load_skill": 1
+    },
+    "mcp_calls": {},
+    "unique_skills": 1,
+    "unique_tools": 1,
+    "model_requests": 4,
+    "input_tokens": 5345,
+    "output_tokens": 202,
+    "usage_status": "complete",
+    "usage_missing_requests": 0,
+    "cached_tokens_included_in_input": true,
+    "doctor_model_requests": 0
+  },
+  "runs": {
+    "67b798b65f6e": {
+      "run_ids": [
+        "67b798b65f6e"
+      ],
+      "skill_activations": {
+        "investigate-test-failure": 1
+      },
+      "tool_calls": {
+        "load_skill": 1
+      },
+      "tool_executions": {
+        "load_skill": 1
+      },
+      "mcp_calls": {},
+      "unique_skills": 1,
+      "unique_tools": 1,
+      "model_requests": 4,
+      "input_tokens": 5345,
+      "output_tokens": 202,
+      "usage_status": "complete",
+      "usage_missing_requests": 0,
+      "cached_tokens_included_in_input": true,
+      "doctor_model_requests": 0
+    }
+  },
+  "rules": {
+    "identical_errors": 2,
+    "identical_reads_without_write": 3
+  },
+  "findings": [],
+  "limitations": [
+    "Repeated calls are only candidates for investigation.",
+    "No estimate of unnecessary tokens; usage does not attribute tokens to individual instructions."
+  ],
+  "doctor_usage": {
+    "model_requests": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+  }
+}

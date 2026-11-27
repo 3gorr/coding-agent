@@ -1,0 +1,29 @@
+{
+  "run_ids": [
+    "d4a7ab9db54e",
+    "da928ae169da"
+  ],
+  "skill_activations": {},
+  "tool_calls": {
+    "write_file": 2,
+    "read_file": 6,
+    "finish_run": 1,
+    "append_file": 14
+  },
+  "tool_executions": {
+    "write_file": 2,
+    "read_file": 6,
+    "finish_run": 1,
+    "append_file": 9
+  },
+  "mcp_calls": {},
+  "unique_skills": 0,
+  "unique_tools": 4,
+  "model_requests": 23,
+  "input_tokens": 61931,
+  "output_tokens": 649,
+  "usage_status": "complete",
+  "usage_missing_requests": 0,
+  "cached_tokens_included_in_input": true,
+  "doctor_model_requests": 0
+}

@@ -1,0 +1,22 @@
+{
+  "servers": {
+    "data": {
+      "command": "{python}",
+      "args": [
+        "-m",
+        "agent.demo_mcp",
+        "/Users/egorslime/Documents/Codex/2026-11-27/https-edu-tbank-ru-my-activities/outputs/coding-agent/artifacts/quality-eval-final/report-B2/workspace"
+      ],
+      "timeout": 12,
+      "tools": {
+        "read_data": {
+          "kind": "read",
+          "path_args": [
+            "path"
+          ],
+          "retryable": true
+        }
+      }
+    }
+  }
+}

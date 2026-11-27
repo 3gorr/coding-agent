@@ -1,0 +1,26 @@
+{
+  "run_ids": [
+    "fca8b883586e"
+  ],
+  "skill_activations": {},
+  "tool_calls": {
+    "read_file": 2,
+    "write_file": 1,
+    "Bash": 1
+  },
+  "tool_executions": {
+    "read_file": 2,
+    "write_file": 1,
+    "Bash": 1
+  },
+  "mcp_calls": {},
+  "unique_skills": 0,
+  "unique_tools": 3,
+  "model_requests": 5,
+  "input_tokens": 7847,
+  "output_tokens": 185,
+  "usage_status": "complete",
+  "usage_missing_requests": 0,
+  "cached_tokens_included_in_input": true,
+  "doctor_model_requests": 0
+}

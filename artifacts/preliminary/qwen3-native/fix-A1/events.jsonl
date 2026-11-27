@@ -1,0 +1,4 @@
+{"id": 1, "time": "2026-11-27T12:39:32.344219+00:00", "session_id": "631036939b82", "run_id": "c6ee17604e92", "type": "run_created", "data": {"mode": "auto", "use_plan": false}}
+{"id": 2, "time": "2026-11-27T12:39:32.823821+00:00", "session_id": "631036939b82", "run_id": "c6ee17604e92", "type": "mcp_connected", "data": {"server": "data", "tools": ["read_data", "delay", "fail"]}}
+{"id": 3, "time": "2026-11-27T12:40:07.700686+00:00", "session_id": "631036939b82", "run_id": "c6ee17604e92", "type": "model_usage", "data": {"usage": {"prompt_tokens": 936, "completion_tokens": 1400}, "model": "qwen3:4b", "category": "agent"}}
+{"id": 4, "time": "2026-11-27T12:40:07.706377+00:00", "session_id": "631036939b82", "run_id": "c6ee17604e92", "type": "run_finished", "data": {}}

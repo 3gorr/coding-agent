@@ -1,3 +1,5 @@
 openai>=1.40
 jsonschema>=4.0
 pytest>=7.0
+mcp>=1.20,<2
+PyYAML>=6

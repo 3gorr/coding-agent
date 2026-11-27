@@ -56,8 +56,13 @@ class Executor:
                 truncated=int(truncated), done_seq=self.store.next_done_seq(run_id),
                 finished_at=now(),
             )
+            self.store.add_event(run_id, 'tool_result', call_id=row['call_id'], name=row['name'],
+                                 args=row['args'], result=payload, status='done')
             self.store.append_message(
                 run_id, {"role": "tool", "tool_call_id": row["call_id"], "content": content},
                 phase=run["phase"],
             )
+            if tool.name == 'finish_run' and payload.get('ok') and payload.get('status') == 'finished':
+                self.store.update_run(run_id, status='finished', final_answer=payload['summary'])
+                self.store.add_event(run_id, 'run_finished', verification='runtime_evidence')
         return payload

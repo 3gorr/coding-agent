@@ -1,0 +1,2 @@
+{"time": "2026-11-27T12:45:21.884118+00:00", "type": "catalog_refreshed", "new": ["investigate-test-failure", "project-report", "weekly-study-plan"], "updates": ["project-report"]}
+{"time": "2026-11-27T12:47:35.467004+00:00", "type": "update_rejected", "name": "project-report", "reason": "candidate failed an outcome, routing or action check", "eval_output": "artifacts/update-demo/evals/project-report-1795783616761391000"}

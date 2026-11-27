@@ -1,0 +1,24 @@
+{
+  "run_ids": [
+    "a945f303332b"
+  ],
+  "skill_activations": {},
+  "tool_calls": {
+    "mcp__data__read_data": 2
+  },
+  "tool_executions": {
+    "mcp__data__read_data": 2
+  },
+  "mcp_calls": {
+    "data/read_data": 2
+  },
+  "unique_skills": 0,
+  "unique_tools": 1,
+  "model_requests": 3,
+  "input_tokens": 3399,
+  "output_tokens": 71,
+  "usage_status": "complete",
+  "usage_missing_requests": 0,
+  "cached_tokens_included_in_input": true,
+  "doctor_model_requests": 0
+}

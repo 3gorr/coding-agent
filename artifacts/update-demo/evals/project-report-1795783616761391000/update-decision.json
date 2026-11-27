@@ -1,0 +1,5 @@
+{
+  "applied": false,
+  "reason": "candidate failed an outcome, routing or action check",
+  "eval_output": "artifacts/update-demo/evals/project-report-1795783616761391000"
+}

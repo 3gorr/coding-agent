@@ -1,0 +1,8 @@
+{
+  "model": "qwen2.5:3b",
+  "source": "https://registry.ollama.ai/v2/library/qwen2.5/manifests/3b",
+  "weights_sha256": "5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6",
+  "template_sha256": "eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175",
+  "installation": "Official weight and template downloaded with HTTPS and verified, imported into Ollama because ollama pull hit TLS timeouts.",
+  "template_source": "https://registry.ollama.ai/v2/library/qwen2.5/blobs/sha256:eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175"
+}

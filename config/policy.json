@@ -13,7 +13,24 @@
     ]
   },
   "directories": {
-    "allow": ["."],
-    "deny": ["private"]
+    "allow": [
+      "."
+    ],
+    "deny": [
+      "private"
+    ]
+  },
+  "mcp": {
+    "allow": [
+      "mcp__data__read_data",
+      "mcp__data__fail",
+      "mcp__data__delay"
+    ]
+  },
+  "market": {
+    "allow": [
+      "market_search",
+      "market_install"
+    ]
   }
 }

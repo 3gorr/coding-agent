@@ -1,0 +1,6 @@
+{
+  "status": "interrupted",
+  "saved_trials": 0,
+  "expected_trials": 30,
+  "reason": "Demo helper shallow-copy bug caused an unnecessary second evaluation. Original completed 30-trial comparison is unchanged; corrected idempotence check follows."
+}

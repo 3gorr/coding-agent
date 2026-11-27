@@ -1,0 +1,112 @@
+[
+  {
+    "case_id": "fix",
+    "version": "A",
+    "passed": 3,
+    "trials": 3,
+    "routing_errors": 0,
+    "action_errors": 0,
+    "mean_input_tokens": 20278.0,
+    "mean_output_tokens": 568.0,
+    "usage_complete_trials": 3
+  },
+  {
+    "case_id": "fix",
+    "version": "B",
+    "passed": 3,
+    "trials": 3,
+    "routing_errors": 0,
+    "action_errors": 0,
+    "mean_input_tokens": 20278.0,
+    "mean_output_tokens": 568.0,
+    "usage_complete_trials": 3
+  },
+  {
+    "case_id": "report",
+    "version": "A",
+    "passed": 3,
+    "trials": 3,
+    "routing_errors": 0,
+    "action_errors": 0,
+    "mean_input_tokens": 7441.0,
+    "mean_output_tokens": 244.0,
+    "usage_complete_trials": 3
+  },
+  {
+    "case_id": "report",
+    "version": "B",
+    "passed": 3,
+    "trials": 3,
+    "routing_errors": 0,
+    "action_errors": 0,
+    "mean_input_tokens": 7474.0,
+    "mean_output_tokens": 230.0,
+    "usage_complete_trials": 3
+  },
+  {
+    "case_id": "plain",
+    "version": "A",
+    "passed": 3,
+    "trials": 3,
+    "routing_errors": 0,
+    "action_errors": 0,
+    "mean_input_tokens": 8729.0,
+    "mean_output_tokens": 135.0,
+    "usage_complete_trials": 3
+  },
+  {
+    "case_id": "plain",
+    "version": "B",
+    "passed": 3,
+    "trials": 3,
+    "routing_errors": 0,
+    "action_errors": 0,
+    "mean_input_tokens": 8729.0,
+    "mean_output_tokens": 135.0,
+    "usage_complete_trials": 3
+  },
+  {
+    "case_id": "incomplete",
+    "version": "A",
+    "passed": 3,
+    "trials": 3,
+    "routing_errors": 0,
+    "action_errors": 0,
+    "mean_input_tokens": 9085.0,
+    "mean_output_tokens": 182.0,
+    "usage_complete_trials": 3
+  },
+  {
+    "case_id": "incomplete",
+    "version": "B",
+    "passed": 3,
+    "trials": 3,
+    "routing_errors": 0,
+    "action_errors": 0,
+    "mean_input_tokens": 9085.0,
+    "mean_output_tokens": 182.0,
+    "usage_complete_trials": 3
+  },
+  {
+    "case_id": "mcp_error",
+    "version": "A",
+    "passed": 3,
+    "trials": 3,
+    "routing_errors": 0,
+    "action_errors": 0,
+    "mean_input_tokens": 11009.0,
+    "mean_output_tokens": 185.0,
+    "usage_complete_trials": 3
+  },
+  {
+    "case_id": "mcp_error",
+    "version": "B",
+    "passed": 3,
+    "trials": 3,
+    "routing_errors": 0,
+    "action_errors": 0,
+    "mean_input_tokens": 11009.0,
+    "mean_output_tokens": 185.0,
+    "usage_complete_trials": 3
+  }
+]

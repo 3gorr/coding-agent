@@ -1,0 +1,34 @@
+{
+  "run_ids": [
+    "8cd5fdbe814e"
+  ],
+  "skill_activations": {
+    "project-report": 1
+  },
+  "tool_calls": {
+    "load_skill": 1,
+    "mcp__data__read_data": 1,
+    "write_file": 4,
+    "read_file": 4,
+    "finish_run": 3
+  },
+  "tool_executions": {
+    "load_skill": 1,
+    "mcp__data__read_data": 1,
+    "write_file": 4,
+    "read_file": 4,
+    "finish_run": 3
+  },
+  "mcp_calls": {
+    "data/read_data": 1
+  },
+  "unique_skills": 1,
+  "unique_tools": 5,
+  "model_requests": 13,
+  "input_tokens": 35100,
+  "output_tokens": 552,
+  "usage_status": "complete",
+  "usage_missing_requests": 0,
+  "cached_tokens_included_in_input": true,
+  "doctor_model_requests": 0
+}
